@@ -35,13 +35,19 @@ class HomePage extends StatelessWidget {
               ),
               KeyedSubtree(
                 key: keys[SectionId.work],
-                child: ProjectsSection(projects: vm.projects, onGetInTouch: vm.emailMe, onOpenLink: vm.openLink,),
+                child: ProjectsSection(
+                  projects: vm.projects,
+                  onGetInTouch: vm.emailMe,
+                  onOpenLink: vm.openLink,
+                ),
               ),
               const ReelSection(),
               KeyedSubtree(
                 key: keys[SectionId.about],
                 child: AboutSection(
-                    profile: vm.profile, experience: vm.experience, onOpenLink: vm.openLink),
+                    profile: vm.profile,
+                    experience: vm.experience,
+                    onOpenLink: vm.openLink),
               ),
               KeyedSubtree(
                 key: keys[SectionId.process],
@@ -53,9 +59,12 @@ class HomePage extends StatelessWidget {
                 child: ContactSection(profile: vm.profile, onEmail: vm.emailMe),
               ),
               EducationSection(items: vm.education),
-              FaqSection(items: vm.faq, openIndex: vm.openFaq, onToggle: vm.toggleFaq),
+              FaqSection(
+                  items: vm.faq, openIndex: vm.openFaq, onToggle: vm.toggleFaq),
               FooterSection(
-                  profile: vm.profile, onNavigate: vm.scrollTo, onOpenLink: vm.openLink),
+                  profile: vm.profile,
+                  onNavigate: vm.scrollTo,
+                  onOpenLink: vm.openLink),
             ]),
           ),
         );
